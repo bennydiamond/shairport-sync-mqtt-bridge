@@ -1,7 +1,7 @@
-ARG SHAIRPORT_VERSION=5.8.2
+ARG SHAIRPORT_VERSION=5.9
 FROM mikebrady/shairport-sync:${SHAIRPORT_VERSION}
 
-ARG SHAIRPORT_VERSION=5.8.2
+ARG SHAIRPORT_VERSION=5.9
 ARG BUILD_INDEX=1
 LABEL org.opencontainers.image.version="${SHAIRPORT_VERSION}-${BUILD_INDEX}" \
       io.shairport-sync.base-version="${SHAIRPORT_VERSION}" \
